@@ -1,0 +1,168 @@
+{
+  "Guid": "299451c4-f703-454b-8abc-76979e0fbd44",
+  "RepoName": "Main plugin repo",
+  "RepoPlugins": [
+    {
+      "PluginGuid": "f53d9eef-0406-4f00-9dbd-6cfb3686e83a",
+      "PluginName": {
+        "ru": "ЦветоФильтр",
+        "en": "ColorFilter"
+      },
+      "Description": {
+        "ru": "Покраска элементов по RAL: общий параметр, фильтр вида и переопределение графики по выбранным аспектам (сечение и проекция, линии и штриховки); выбранный параметр и набор аспектов запоминаются и восстанавливаются, кнопка-свотч открывает сетку всех цветов RAL для быстрого выбора, палитра надёжно открывается в каждой сессии окна и сообщает об ошибке в карточке цвета, а после выбора элемента окно возвращается на передний план, не заменяя выбранный элемент предвыделением (v0.7.3).",
+        "en": "RAL colour coding: shared parameter, view filter, and graphic overrides by the checked aspects (section and projection, lines and fills); the chosen parameter and aspect set are remembered and restored, a swatch button opens a grid of every RAL colour for a quick pick, the palette opens reliably in every window session and reports a failed open in the colour card, and after a pick the window returns to the front without replacing the picked element with the current preselection (v0.7.3)."
+      },
+      "Versions": [
+        {
+          "PluginGuid": "f53d9eef-0406-4f00-9dbd-6cfb3686e83a",
+          "VersionGuid": "c3eac417-4b0c-4ba7-80f9-04ccbd67462b",
+          "Version": "0.7.3",
+          "Description": {
+            "ru": "Покраска элементов по RAL: общий параметр, фильтр вида и переопределение графики по выбранным аспектам (сечение и проекция, линии и штриховки); выбранный параметр и набор аспектов запоминаются и восстанавливаются, кнопка-свотч открывает сетку всех цветов RAL для быстрого выбора, палитра надёжно открывается в каждой сессии окна и сообщает об ошибке в карточке цвета, а после выбора элемента окно возвращается на передний план, не заменяя выбранный элемент предвыделением (v0.7.3).",
+            "en": "RAL colour coding: shared parameter, view filter, and graphic overrides by the checked aspects (section and projection, lines and fills); the chosen parameter and aspect set are remembered and restored, a swatch button opens a grid of every RAL colour for a quick pick, the palette opens reliably in every window session and reports a failed open in the colour card, and after a pick the window returns to the front without replacing the picked element with the current preselection (v0.7.3)."
+          },
+          "CommandNameWithNamespace": "BimDeck.ColorFilter.Commands.ColorFilterCommand",
+          "DllNameWithoutExt": "BimDeck.ColorFilter",
+          "PluginUrisByRevitVersions": {
+            "2021": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ColorFilter/0.7.3/R21.zip",
+              "ZipHash": "c065517e9e01519a219e9a364feec1e9c5bd7d5110fa03220cf890030d12d4e5"
+            },
+            "2022": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ColorFilter/0.7.3/R22.zip",
+              "ZipHash": "abcfb68192456f92364374f27a4981d8123f31d4e6f66c258b1b90328c35c69a"
+            },
+            "2023": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ColorFilter/0.7.3/R23.zip",
+              "ZipHash": "4c3514a952a2508009ef326a0566cfe7fa95db856571ce256da50f72ee4a9613"
+            },
+            "2024": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ColorFilter/0.7.3/R24.zip",
+              "ZipHash": "1481a0ff95c33ec0d0da2a081d90060f7e172a3189178251b858ebe7fa198c62"
+            },
+            "2025": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ColorFilter/0.7.3/R25.zip",
+              "ZipHash": "168cc1cf7c87b5a7a9068f119149bcd5f0b08b82bde60104acbf2d7a6967d649"
+            },
+            "2026": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ColorFilter/0.7.3/R26.zip",
+              "ZipHash": "29acbbf8f14f6e58eb7f2ebf434c9713d98c2a4b29c23c86496bb3d9918b0a13"
+            },
+            "2027": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ColorFilter/0.7.3/R27.zip",
+              "ZipHash": "77ef5a8e2d50f3ce1a1db2c6abe7c90b960b3e973be22cddef31318cee2db581"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "PluginGuid": "32d75f56-e875-4087-821d-7aa242b2cc8a",
+      "PluginName": {
+        "ru": "Восстановление параметров",
+        "en": "ParameterRestorer"
+      },
+      "Description": {
+        "ru": "Резервное копирование и восстановление значений выбранных параметров экземпляров текущей модели, включая выбор семейства и удаление бэкапа в корзину (v0.2.0).",
+        "en": "Backup and restore of selected instance parameter values of the current model, including family scope and deleting a backup to the recycle bin (v0.2.0)."
+      },
+      "Versions": [
+        {
+          "PluginGuid": "32d75f56-e875-4087-821d-7aa242b2cc8a",
+          "VersionGuid": "abf8cef4-ff91-5d4f-6cc7-f27a96e85eb5",
+          "Version": "0.2.0",
+          "Description": {
+            "ru": "Резервное копирование и восстановление значений выбранных параметров экземпляров текущей модели, включая выбор семейства и удаление бэкапа в корзину (v0.2.0).",
+            "en": "Backup and restore of selected instance parameter values of the current model, including family scope and deleting a backup to the recycle bin (v0.2.0)."
+          },
+          "CommandNameWithNamespace": "BimDeck.ParameterRestorer.Commands.ParameterRestorerCommand",
+          "DllNameWithoutExt": "BimDeck.ParameterRestorer",
+          "PluginUrisByRevitVersions": {
+            "2021": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ParameterRestorer/0.2.0/R21.zip",
+              "ZipHash": "adb9e66eb45968f85e054e147def6655e047981008c4ba22f604b21ec6ffdde5"
+            },
+            "2022": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ParameterRestorer/0.2.0/R22.zip",
+              "ZipHash": "8025bd87eda82cee1892e7c52841e0ceeffd3f5d91be9a4f43c6764d963ce70e"
+            },
+            "2023": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ParameterRestorer/0.2.0/R23.zip",
+              "ZipHash": "1a171a36ee30571ac2d9f16804951df6268ad42056578a764ea652e261741673"
+            },
+            "2024": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ParameterRestorer/0.2.0/R24.zip",
+              "ZipHash": "efb7d769d8b109a39c2be7744de644ac7b04422143105d224fe015d9b58b77e2"
+            },
+            "2025": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ParameterRestorer/0.2.0/R25.zip",
+              "ZipHash": "220613cd1c0b44d4929ca10d2c90c9491000ffc166890530ead0961f391e5f49"
+            },
+            "2026": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ParameterRestorer/0.2.0/R26.zip",
+              "ZipHash": "873a196727333ae23e54048f20ace1cb32e20a87f4a984e27c73b0e90de4d7ea"
+            },
+            "2027": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.ParameterRestorer/0.2.0/R27.zip",
+              "ZipHash": "ca7d5687ec3096bbfa889a7f9d83c1b7e24582ae8991aafe7a3d90d8f08aafe3"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "PluginGuid": "cdd455fa-c066-402c-80a7-ad2449c4ff75",
+      "PluginName": {
+        "ru": "Восстановление рабочих наборов",
+        "en": "WorksetsRestorer"
+      },
+      "Description": {
+        "ru": "Экспорт, импорт и применение раскладки элементов по рабочим наборам модели Revit; наборы вида (виды и шаблоны) включаются по выбору и по умолчанию исключены (v0.2.0).",
+        "en": "Exports, imports and applies the element layout of Revit model worksets; view worksets (views and templates) are opt-in and excluded by default (v0.2.0)."
+      },
+      "Versions": [
+        {
+          "PluginGuid": "cdd455fa-c066-402c-80a7-ad2449c4ff75",
+          "VersionGuid": "b9f7860a-90d4-f686-e804-b471fc434171",
+          "Version": "0.2.0",
+          "Description": {
+            "ru": "Экспорт, импорт и применение раскладки элементов по рабочим наборам модели Revit; наборы вида (виды и шаблоны) включаются по выбору и по умолчанию исключены (v0.2.0).",
+            "en": "Exports, imports and applies the element layout of Revit model worksets; view worksets (views and templates) are opt-in and excluded by default (v0.2.0)."
+          },
+          "CommandNameWithNamespace": "BimDeck.WorksetsRestorer.Commands.WorksetsRestorerCommand",
+          "DllNameWithoutExt": "BimDeck.WorksetsRestorer",
+          "PluginUrisByRevitVersions": {
+            "2021": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.WorksetsRestorer/0.2.0/R21.zip",
+              "ZipHash": "08d0b2ae6cc1ae313795e4a58f4ec5991b08c0d28c284a6a16ebb3a50ad51e8b"
+            },
+            "2022": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.WorksetsRestorer/0.2.0/R22.zip",
+              "ZipHash": "95e7059b5cd5558e475ec98dc1f3cd10e7a7e1c5905816738c8da5692e86aad8"
+            },
+            "2023": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.WorksetsRestorer/0.2.0/R23.zip",
+              "ZipHash": "5ce7cf7bce42de5300952e35e55f7eb9164850185710813b133e472e1c17a1c7"
+            },
+            "2024": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.WorksetsRestorer/0.2.0/R24.zip",
+              "ZipHash": "7bcf5ee83a6ca3b647200c66fcd1bf32d3398259465de8f2f590112c18899f08"
+            },
+            "2025": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.WorksetsRestorer/0.2.0/R25.zip",
+              "ZipHash": "83f7945ab239f473458d53deeea6a10a81c09ecd93eeae3d8f2fdf084a39643b"
+            },
+            "2026": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.WorksetsRestorer/0.2.0/R26.zip",
+              "ZipHash": "f2d14cc67ce9c7a15221f8a9241259b0ba3cf170f61627bb77a394a646fd8dfd"
+            },
+            "2027": {
+              "ZipArchiveUri": "https://bimdeck.244400.xyz/files/BimDeck.WorksetsRestorer/0.2.0/R27.zip",
+              "ZipHash": "97c8664ed43c23fc4cd72597bc7c0a1e765fbde83042ad9139d9bc49d7ea3f95"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
